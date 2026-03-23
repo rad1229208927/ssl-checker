@@ -1,0 +1,41 @@
+{
+  "name": "ssl-checker",
+  "version": "1.0.0",
+  "description": "SSL Certificate Checker CLI Tool - Check certificate status, expiry dates, and generate reports",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ssl-checker": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ssl",
+    "certificate",
+    "security",
+    "checker",
+    "cli",
+    "tls",
+    "https"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rad1229208927/ssl-checker.git"
+  },
+  "dependencies": {
+    "@types/node": "^25.5.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

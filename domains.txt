@@ -1,0 +1,24 @@
+# Sample domains for SSL checking
+# Add your domains here (one per line)
+# Lines starting with # are comments
+
+# Tech Companies
+google.com
+github.com
+stackoverflow.com
+nodejs.org
+typescriptlang.org
+microsoft.com
+apple.com
+
+# Cloud Providers
+aws.amazon.com
+azure.microsoft.com
+cloud.google.com
+
+# Security Resources
+letsencrypt.org
+ssllabs.com
+
+# Add your own domains below
+
